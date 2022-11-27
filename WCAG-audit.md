@@ -44,7 +44,7 @@ Ik vind nog wel dat ik duidelijke(re) hover en focus states kenbaar kan maken. D
 
 ## 🚩 headings and landmarks
 
-Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de content te begrijpen. 
+Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de content te begrijpen. Ook gebruik ik de headings in chronologische volgorde. Hieronder twee resulaten vanuit de Chrome extensie: "Web Developer".
 
 ### Document outline Home
 
