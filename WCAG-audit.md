@@ -17,3 +17,11 @@ Ook geeft de Lighthouse test aan, dat een checkbox geen bijbehorende `<label>` e
 ![image](https://user-images.githubusercontent.com/112861614/204152902-8300d0fe-bd5e-4110-8392-73b89f502bbb.png)
 
 # Handmatige test
+
+## ⌨️ Start with the keyboard
+
+## 🎧 Try it with a screen reader
+
+## 🖲️ Interactive elements
+
+## 🚩 headings and landmarks
