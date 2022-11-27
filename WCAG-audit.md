@@ -2,11 +2,13 @@
 
 ## Accessibility resultaat Homepage
 
-![image](https://user-images.githubusercontent.com/112861614/204152467-d4888cfd-3b2e-42bb-9e03-00a6538b912f.png)
+<img src="https://user-images.githubusercontent.com/112861614/204152467-d4888cfd-3b2e-42bb-9e03-00a6538b912f.png" width="600px">
+<img src="https://user-images.githubusercontent.com/112861614/204153503-881d0c55-79ac-4768-a2e2-55457f9f6ab6.png" width="600px">
 
 ## Accessibility resultaat Toolboard
 
-![image](https://user-images.githubusercontent.com/112861614/204153318-df26b31d-77e2-4214-9631-0977bc21bfac.png)
+<img src="https://user-images.githubusercontent.com/112861614/204153318-df26b31d-77e2-4214-9631-0977bc21bfac.png" width="600px">
+<img src="https://user-images.githubusercontent.com/112861614/204153568-d0d49619-5a89-44c1-9697-c18e2bc7100e.png" width="600px">
 
 ### Aandachtspunten
 
@@ -25,8 +27,29 @@ Voor het Toolboard meldt de test ook aandachtspunten met betrekking tot de label
 
 ## ⌨️ Start with the keyboard
 
+De tab volgorde gaat zoals ik wil dat het werkt. De eerste tab begint namelijk bij het logo - Begin hier knop - Lees meer knop. Vervolgens helemaal onderaan weer een Begin knop en als laatste Vragen? knop.
+
+Ook bij het Toolboard begint de tab bij het logo. Maar vervolgens brengt de volgende tab mij naar het eerste richtlijn element met daarna de checkbox. Dit lijkt in eerste instantie misschien de bedoeling, maar de navigatie komt pas aan het einde aan bod. Deze volgorde klopt natuurlijk niet. De navigatie rechts in beeld, zou namelijk eerst in focus moeten komen. Dit is op te lossen met een tabindex. Daarnaast verwachte ik een probleem nadat er een principe geselecteerd zou zijn in de navigatie. Tot mijn verbazing werkte dit wel al goed. De focus ligt namelijk meteen bij de betreffende principe/richtlijn.
+
 ## 🎧 Try it with a screen reader
+
+Tijdens het gebruiken van de Verteller die met Windows word meegeleverd, werd alle informatieve content voorgelezen. Toch kan ik me voorstellen dat de headings die ik gebruik verwarrend kunnen zijn, zoals: "W3C. Richtlijnen". Daarnaast werd de afbeelding op de homepage voorgelezen als "afbeelding", wat natuurlijk onnodig is. Zoals ik al bij de Lighthouse test had omschreven, kan ik hiervoor een `alt=""` meegeven aan het `<img>` element.
 
 ## 🖲️ Interactive elements
 
+Door herkenbare elementen te gebruiken, zoals vierkante checkboxes verbeter ik de User Experience. Ook zorg ik ervoor dat klikbare elementen een `cursor: pointer;` hebben, zodat de klik functie duidelijk is.
+Voor de uitklapbare `<details>` elementen heb ik een driehoekje gemaakt die van kleur veranderd en omdraait, zodra de inhoud word getoond.
+
+Ik vind nog wel dat ik duidelijke(re) hover en focus states kenbaar kan maken. De knoppen worden groter op hover, maar met een kleur tint kan ik het verbeteren.
+
 ## 🚩 headings and landmarks
+
+Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de content te begrijpen. 
+
+### Document outline Home
+
+<img src="https://user-images.githubusercontent.com/112861614/204154840-bd2d3a5b-5715-4cc0-8697-1eeddcb20d41.png)" width="900px">
+
+### Document outline Toolboard
+
+<img src="https://user-images.githubusercontent.com/112861614/204154814-3e837f67-baf2-4663-976f-1f9e867772e9.png)" width="900px">
