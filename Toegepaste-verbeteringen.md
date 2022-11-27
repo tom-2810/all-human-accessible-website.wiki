@@ -1,7 +1,7 @@
-- labels
+# labels
 
-- alt
+# alt
 
-- Dark mode
+# Dark mode
 
-- headings aria hidden
+# headings aria hidden
