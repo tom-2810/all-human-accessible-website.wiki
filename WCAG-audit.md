@@ -16,12 +16,12 @@ Volgens de automatische Lighthouse test hebben de afbeeldingen geen (goede) alte
 Ook staat erbij dat dit alleen hoeft te gelden voor informatieve elementen. En is dus niet van toepassing op de afbeeldingen die ik toon.
 Door Toolgankelijk toegankelijker te maken, kan ik iedere afbeeldingen een `alt=""` geven. Hierdoor begrijpt de browser en hulpprogramma's, zoals screenreaders, dat deze content niet informatief is en dus niet voorgelezen hoeft te worden.
 
-<img src="https://user-images.githubusercontent.com/112861614/204153434-239643ea-89bb-4ced-81f5-d0c028b62240.png" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204153434-239643ea-89bb-4ced-81f5-d0c028b62240.png" width="840px">
 
 Ook geeft de Lighthouse test aan, dat een checkbox geen bijbehorende `<label>` element heeft. Deze checkbox wil ik als darkmode switch gaan gebruiken en stylen. Zodra ik dit ga doen, kan ik dit bijvoorbeeld met een label duidelijk maken. _ 🌙 donkere modus _ .
 Voor het Toolboard meldt de test ook aandachtspunten met betrekking tot de labels. De checkboxes van iedere richtlijn hebben namelijk geen `<label>` buiten `<input>`. Ik zou een label kunnen maken die de checkbox meer betekenis geeft voor screenreader gebruikers. Vervolgens zet ik dit element op `display: none;`.
 
-<img src="https://user-images.githubusercontent.com/112861614/204153379-69a640a5-ad68-43a4-932a-0d601974491e.png" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204153379-69a640a5-ad68-43a4-932a-0d601974491e.png" width="840px">
 
 # Handmatige test
 
@@ -48,8 +48,8 @@ Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de 
 
 ### Document outline Home
 
-<img src="https://user-images.githubusercontent.com/112861614/204154840-bd2d3a5b-5715-4cc0-8697-1eeddcb20d41.png" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204154840-bd2d3a5b-5715-4cc0-8697-1eeddcb20d41.png" width="840px">
 
 ### Document outline Toolboard
 
-<img src="https://user-images.githubusercontent.com/112861614/204154814-3e837f67-baf2-4663-976f-1f9e867772e9.png" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204154814-3e837f67-baf2-4663-976f-1f9e867772e9.png" width="840px">
