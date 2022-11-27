@@ -1,3 +1,3 @@
-- Lighthouse test
+# Lighthouse test
 
-- Handmatige test
+# Handmatige test
