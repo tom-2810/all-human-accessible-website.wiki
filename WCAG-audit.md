@@ -42,9 +42,9 @@ Voor de uitklapbare `<details>` elementen heb ik een driehoekje gemaakt die van 
 
 Ik vind nog wel dat ik duidelijke(re) hover en focus states kenbaar kan maken. De knoppen worden groter op hover, maar met een kleur tint kan ik het verbeteren.
 
-## 🚩 headings and landmarks
+## 🚩 Headings and Landmarks
 
-Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de content te begrijpen. Ook gebruik ik de headings in chronologische volgorde. Hieronder twee resulaten vanuit de Chrome extensie: "Web Developer".
+Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de content te begrijpen. Ook gebruik ik de headings in chronologische volgorde. Hieronder twee resultaten vanuit de Chrome extensie: "Web Developer".
 
 ### Document outline Home
 
