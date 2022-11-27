@@ -2,13 +2,13 @@
 
 ## Accessibility resultaat Homepage
 
-<img src="https://user-images.githubusercontent.com/112861614/204152467-d4888cfd-3b2e-42bb-9e03-00a6538b912f.png" width="500px">
-<img src="https://user-images.githubusercontent.com/112861614/204153503-881d0c55-79ac-4768-a2e2-55457f9f6ab6.png" width="500px">
+<img src="https://user-images.githubusercontent.com/112861614/204152467-d4888cfd-3b2e-42bb-9e03-00a6538b912f.png" width="400px">
+<img src="https://user-images.githubusercontent.com/112861614/204153503-881d0c55-79ac-4768-a2e2-55457f9f6ab6.png" width="400px">
 
 ## Accessibility resultaat Toolboard
 
-<img src="https://user-images.githubusercontent.com/112861614/204153318-df26b31d-77e2-4214-9631-0977bc21bfac.png" width="500px">
-<img src="https://user-images.githubusercontent.com/112861614/204153568-d0d49619-5a89-44c1-9697-c18e2bc7100e.png" width="500px">
+<img src="https://user-images.githubusercontent.com/112861614/204153318-df26b31d-77e2-4214-9631-0977bc21bfac.png" width="400px">
+<img src="https://user-images.githubusercontent.com/112861614/204153568-d0d49619-5a89-44c1-9697-c18e2bc7100e.png" width="400px">
 
 ### Aandachtspunten
 
