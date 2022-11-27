@@ -48,8 +48,8 @@ Door gebruik te maken van zoveel mogelijke semantische code, help ik browser de 
 
 ### Document outline Home
 
-<img src="https://user-images.githubusercontent.com/112861614/204154840-bd2d3a5b-5715-4cc0-8697-1eeddcb20d41.png)" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204154840-bd2d3a5b-5715-4cc0-8697-1eeddcb20d41.png" width="900px">
 
 ### Document outline Toolboard
 
-<img src="https://user-images.githubusercontent.com/112861614/204154814-3e837f67-baf2-4663-976f-1f9e867772e9.png)" width="900px">
+<img src="https://user-images.githubusercontent.com/112861614/204154814-3e837f67-baf2-4663-976f-1f9e867772e9.png" width="900px">
