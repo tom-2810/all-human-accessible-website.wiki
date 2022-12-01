@@ -8,4 +8,5 @@ Ook gaf Lighthouse aan dat er alt attributen miste. Hier had ik bewust voor geko
 
 # Verbeterde Lighthouse test
 
-## 
+## Resultaat Homepage
+<img src="https://user-images.githubusercontent.com/112861614/205074455-7fa966f9-3145-4d8c-bece-a77a9d631c60.png" width="420px">
