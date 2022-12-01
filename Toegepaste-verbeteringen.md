@@ -5,3 +5,7 @@ De eerste verbetering die ik heb aangebracht om Toolgankelijk toegankelijker te 
 # Alt
 
 Ook gaf Lighthouse aan dat er alt attributen miste. Hier had ik bewust voor gekozen, omdat ik dacht dat deze alleen nodig zijn bij informatieve content. Blijkbaar moet je dit expliciet aangeven door een lege alt toe te voegen `alt=""`. 
+
+# Verbeterde Lighthouse test
+
+## 
